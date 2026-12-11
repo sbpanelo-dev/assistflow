@@ -1,0 +1,7 @@
+{
+  "name": "assistflow",
+  "version": "1.0.0",
+  "description": "AssistFlow - Student Assistant Application and Placement System (NCF) - working prototype",
+  "scripts": { "start": "node --no-warnings server.js" },
+  "engines": { "node": ">=22.13" }
+}
