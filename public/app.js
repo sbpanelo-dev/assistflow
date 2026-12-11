@@ -78,7 +78,7 @@ function loginView() {
   return `<div class="login"><div class="lbrand">${logo}<h1>AssistFlow</h1><hr><p>Student Assistant Application and Placement System</p><p style="font-size:12px;margin-top:20px">Naga College Foundation, Inc.</p></div>
   <div class="lform"><div class="in"><h1>Welcome back</h1><p class="mu">Log in with your NCF school email.</p><form data-form="login" class="f" style="margin-top:14px">${fld('School email *', 'email', '', 'required placeholder="name@ncf.edu.ph" autocomplete="username"', 'email')}${fld('Password *', 'password', '', 'required autocomplete="current-password"', 'password')}<button class="btn">Log In</button></form>
   <p class="mu" style="margin-top:12px">Don’t have an account? <a href="#/register"><b>Create an account</b></a> (students)</p>
-  <div class="demo"><small>Demo accounts (password <b>ncf12345</b>) — click to fill:</small><br>${demo.map(([l, e]) => `<button class="btn o sm" data-act="fill" data-e="${e}">${l}</button>`).join('')}</div></div></div></div>`;
+  <div class="demo"><small>Choose role (password <b>ncf12345</b>) — click to fill:</small><br>${demo.map(([l, e]) => `<button class="btn o sm" data-act="fill" data-e="${e}">${l}</button>`).join('')}</div></div></div></div>`;
 }
 function regView() {
   return `<div class="reg"><div class="row" style="justify-content:center;margin-bottom:14px">${logo.replace('class="logo"', 'class="logo" style="background:var(--g)"')}<h2 style="color:var(--g)">AssistFlow</h2></div>${card(`<h1>Create your student account</h1><p class="mu">Register once, then fill out your application form. Students do not choose a department or position.</p>
